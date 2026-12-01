@@ -162,10 +162,11 @@ A2A servers for search, data retrieval, and information extraction.
 
 - [kikiyop1101/boim-mcp](https://github.com/kikiyop1101/boim-mcp) ☁️ - BOIM — free, read-only A2A 1.0 agent for finding Korean businesses (about 2.7M nationwide, every industry), vendors with public procurement records and live public-sector bid notices. Live Agent Card at [boim.io/.well-known/agent-card.json](https://boim.io/.well-known/agent-card.json), JSON-RPC `SendMessage` (and legacy `message/send`) at `https://boim.io/api/a2a`; also an MCP server at `https://boim.io/api/mcp`.
 
+- [SpecStream](https://specstream.ai/agents) 🐍 ☁️ - Live web data from a request in plain words: companies, local businesses, people at companies, job posts, filings, tenders and grants, every value with the page it came from. Each request is priced before it runs and you pay only for matches. Without credentials it reads the request back and quotes it; with a SpecStream API key or OAuth token it runs the approved maximum and returns the rows as a data artifact. A2A 1.0 and 0.3 JSON-RPC at `https://api.specstream.ai/a2a`. Also exposes an MCP server at `https://api.specstream.ai/mcp` (97 tools). [Agent Card](https://api.specstream.ai/.well-known/agent-card.json)
+
 - [archlooks Projects Agent](https://archlooks.com) ☁️ - Read-only A2A agent over a 65k+ architecture & interior design project gallery: plain-text query or `project <id>` returns matching project cards with location, author and links; full project pages are x402-gated ($0.01 USDC). A2A JSON-RPC `message/send` at `https://archlooks.com/a2a`; also an MCP server at `https://archlooks.com/mcp`. [Agent Card](https://archlooks.com/.well-known/agent-card.json)
 
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
-
 
 ### 💬 <a name="communication-services"></a>Communication Services
 
