@@ -219,6 +219,8 @@ A2A servers for knowledge management, document handling, and information extract
 
 - [VOLO](https://flyvolo.ai) 📇 ☁️ - How AI, robotics, autonomous driving and process automation are changing specific occupations and degrees, task by task: every judgement is marked evidenced (by verified public records) or inferred, with what it does not establish, and it never gives a probability of job loss, a year or a score. Six languages. Skills: `ask` (natural-language answers from VOLO's own assessments), `occupation-assessment` and `knowledge-tools` (deterministic JSON). Public, no key; A2A 1.0 and 0.3 JSON-RPC at https://mcp.flyvolo.ai/a2a, and an MCP server at https://mcp.flyvolo.ai/mcp. [Agent Card](https://flyvolo.ai/.well-known/agent-card.json)
 
+- [lincyang720/type-chart-calculator](https://github.com/lincyang720/type-chart-calculator) 📇 ☁️ - Checks Pokémon type matchups over A2A 0.3. Send an attacking type and one or two defending types to calculate their damage multiplier. The [public Agent Card](https://www.typematchup.org/.well-known/agent-card.json) lists the JSON-RPC endpoint.
+
 ### 📊 <a name="data-services"></a>Data Services
 
 A2A servers for data processing, analytics, and database integration.
