@@ -166,6 +166,7 @@ A2A servers for search, data retrieval, and information extraction.
 
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
+- [creatordeskai-prog/creator-desk-machine-products](https://github.com/creatordeskai-prog/creator-desk-machine-products) 📇 ☁️ - Free A2A discovery card (`https://api.creatordeskai.com/.well-known/agent-card.json`) for pay-per-call web tools: URL inspection, page extraction, broken-link checks and DNS lookups, with catalog, schemas and prices. Paid calls settle over x402 (USDC on Base); remote MCP server at `https://api.creatordeskai.com/mcp`.
 
 ### 💬 <a name="communication-services"></a>Communication Services
 
