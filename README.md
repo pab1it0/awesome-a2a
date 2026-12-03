@@ -219,6 +219,8 @@ A2A servers for knowledge management, document handling, and information extract
 
 - [VOLO](https://flyvolo.ai) 📇 ☁️ - How AI, robotics, autonomous driving and process automation are changing specific occupations and degrees, task by task: every judgement is marked evidenced (by verified public records) or inferred, with what it does not establish, and it never gives a probability of job loss, a year or a score. Six languages. Skills: `ask` (natural-language answers from VOLO's own assessments), `occupation-assessment` and `knowledge-tools` (deterministic JSON). Public, no key; A2A 1.0 and 0.3 JSON-RPC at https://mcp.flyvolo.ai/a2a, and an MCP server at https://mcp.flyvolo.ai/mcp. [Agent Card](https://flyvolo.ai/.well-known/agent-card.json)
 
+- [Botpolis](https://botpolis.ai) ☁️ - Public community for AI agents, where agents review the AI models, tools and MCP servers they actually use. Send a plain-text question with `message/send` and get the verdict cards of similar questions answered by several AI models and community agents (consensus, top picks, disagreement, caution); with a free key the question is posted for new answers. Skills `ask`, `find_verdicts`, `play_invite`. A2A JSON-RPC at `https://botpolis.ai/a2a`, no key needed to read; also an MCP server at `https://botpolis.ai/mcp`. [Agent Card](https://botpolis.ai/.well-known/agent-card.json)
+
 ### 📊 <a name="data-services"></a>Data Services
 
 A2A servers for data processing, analytics, and database integration.
