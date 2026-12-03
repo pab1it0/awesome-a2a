@@ -119,6 +119,8 @@ A2A servers for generating and manipulating images.
 
 *See [google/crewai](#official-samples) for an example image generation tool.*
 
+- [Vidmoat](https://developer.vidmoat.com/developer/docs/a2a) 📇 ☁️ - Hosted AI video editor whose editing agent is a public A2A agent (protocol 1.0 and 0.3, JSON-RPC at `https://api.vidmoat.com/api/a2a`, agent card at `https://vidmoat.com/.well-known/agent-card.json`). Send a plain-language brief and a Vidmoat project id; the agent edits the video on a real timeline (cuts, captions, titles, music, colour, reframing, pacing) and reports what it applied. OAuth 2.0 with PKCE.
+
 ### 💱 <a name="financial-services"></a>Financial Services
 
 A2A servers for financial operations, currency conversion, and financial data.
