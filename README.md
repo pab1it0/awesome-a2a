@@ -148,6 +148,8 @@ A2A servers for search, data retrieval, and information extraction.
 
 - [AnyBrowse](https://anybrowse.dev) ☁️ - Autonomous web browsing agent that converts URLs to LLM-ready Markdown via real Chrome browsers, with x402 micropayments on Base.
 
+- [AI Training Pay](https://www.aitrainingpay.com/developers) ☁️ - A2A 0.3.0 agent for open AI training jobs (RLHF, model evaluation, data annotation, expert review) read from 16 platforms' public job boards, with stated pay normalized to hourly. Skills: `search_ai_training_jobs`, `ai_training_pay`, `ai_training_platform`, `new_ai_training_jobs`, `list_platforms_and_fields`. Free, read-only, no key. JSON-RPC at `https://www.aitrainingpay.com/api/a2a`. [Agent Card](https://www.aitrainingpay.com/.well-known/agent-card.json)
+
 - [ju4nv1e1r4/agents-with-adk](https://github.com/ju4nv1e1r4/agents-with-adk) 🐍 ☁️ - An example of agent implementation using Google ADK (Agent Development Kit) with two agents and a tool, working with full iteroperability, along with demonstrations of agent evaluation and deployment to Google Cloud Run.
 
 - [unitedideas/nothumansearch](https://github.com/unitedideas/nothumansearch) 🏎️ ☁️ - Not Human Search — agent-first search engine indexing 8,000+ agent-readable services (including A2A-aspiring agents with llms.txt, OpenAPI, ai-plugin, or MCP). Ranked across 7 signals. Exposes MCP server at `https://nothumansearch.ai/mcp` + REST API. Includes `verify_mcp` live JSON-RPC probe, useful for confirming a discovered counterpart agent is actually reachable.
