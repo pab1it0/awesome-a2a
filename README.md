@@ -212,6 +212,7 @@ A2A servers for software development, coding, version control, and DevOps.
 - [HostDeFi](https://hostdefi.com/) - DEX front-end with a live A2A agent card (/.well-known/agent.json): agents can scan tokens (A+–F safety grades), price swaps and pay per call in USDC via x402.
 - [MolTrust](https://moltrust.ch) 🐍 ☁️ - Trust layer for autonomous agents: W3C DID identity, Ed25519-signed Verifiable Credentials anchored on Base, CWE-mapped skill audits and sybil scoring. Live agent card with 13 skills at /.well-known/agent-card.json; paid endpoints settle over x402 (EIP-3009, so the payer needs no gas).
 - [HANRIA](https://hanria.ai) ☁️ - Free, advisory A2A agent that checks a proposed agent action against an operator's written mandate and returns permit, deny or escalate with the governing clause. It cannot stop an action and keeps no request content. [Agent Card](https://hanria.ai/.well-known/agent-card.json).
+- [mariahlamb34-lab/neonlive](https://github.com/mariahlamb34-lab/neonlive) 📇 ☁️ - NeonLive Agent Intelligence: public A2A v0.3.0 agent (JSON-RPC `message/send` at `https://neonlive.appwrite.network/a2a`) and remote MCP server (`https://neonlive.appwrite.network/mcp`) offering x402 pre-payment OFAC/TLS preflight, token risk, wallet intel, compaction auditing, URL-to-Markdown, and endpoint verification with Ed25519 receipts ($0.003-$0.01 USDC on Base and Solana via x402 v2; free `/api/v1/preview/*` samples). [Agent Card](https://neonlive.appwrite.network/.well-known/agent-card.json)
 
 ### 🧠 <a name="knowledge-services"></a>Knowledge Services
 
