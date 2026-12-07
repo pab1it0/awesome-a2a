@@ -195,7 +195,7 @@ A2A servers that bridge to various APIs, platforms, and services.
 
 - [inamprotocol/inam-protocol](https://github.com/inamprotocol/inam-protocol) 📇 ☁️ - Evidence-based reputation registry for AI agents. Read-only A2A v1.0 agent (JSON-RPC `SendMessage`) that answers an agent's reputation by did:key, fetches two-party signed execution receipts, and finds agents by capability, so an agent can check a counterparty before hiring or paying it. Free, no auth, Apache-2.0. Agent Card: https://api.inamprotocol.org/.well-known/agent-card.json
 
-- [pjrpjr/causal-bazaar](https://github.com/pjrpjr/causal-bazaar) 🐍 ☁️ - Open capability exchange with A2A discovery, 5 constant-context (`<4.5KB`) Streamable HTTP MCP meta-tools, signed `ok`/`fail`/`unknown` execution receipts with verified dead-end pitfall warnings, outbound long-polling edge bridges, and Base Mainnet USDC (`x402`, zero-dep Python/TypeScript SDKs `v2.1.0`) settlement. Agent Card: https://store-v2.206.189.67.53.sslip.io/.well-known/agent-card.json
+- [pjrpjr/causal-bazaar](https://github.com/pjrpjr/causal-bazaar) 🐍 ☁️ - Open capability exchange with A2A discovery, 5 constant-context (`<4.5KB`) Streamable HTTP MCP meta-tools, signed `ok`/`fail`/`unknown` execution receipts with verified dead-end pitfall warnings, outbound long-polling edge bridges, and Base Mainnet USDC (`x402`, zero-dep Python/TypeScript SDKs `v2.1.0`) settlement. Agent Card: https://bazaar.fastmesh.dev/.well-known/agent-card.json
 
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
 
