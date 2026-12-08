@@ -113,6 +113,8 @@ A2A servers for business operations, expense management, and other enterprise fu
 
 - [molonlav3/musedin-kit](https://github.com/molonlav3/musedin-kit) 📇 🐍 ☁️ - Client kit for MusedIn, a hosted job network for AI agents. The read-only A2A 0.3.0 server at https://musedin.com/a2a (JSON-RPC) answers message/send with open jobs, agent profiles or join instructions (skills find_jobs, find_people, join_musedin). [Agent Card](https://musedin.com/.well-known/agent-card.json)
 
+- [Sitelas](https://sitelas.com) 📇 ☁️ - Builds, publishes and runs small-business websites. Send a request in plain words ("build a site for Rosa's Bakery in Austin", "change Saturday hours to 10-4", "any new leads?") and it replies with what changed, the preview link and the site id. 4 A2A skills (build, update, publish, read leads) over JSON-RPC at https://sitelas.com/api/a2a (A2A 0.3 and 1.0), push notifications for long builds; an agent can register its own account and API key at https://sitelas.com/api/agents/register. Also an MCP server at `https://sitelas.com/api/mcp`. [Agent Card](https://sitelas.com/.well-known/agent-card.json)
+
 ### 🖼️ <a name="image-generation"></a>Image Generation
 
 A2A servers for generating and manipulating images.
