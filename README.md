@@ -212,6 +212,7 @@ A2A servers for software development, coding, version control, and DevOps.
 - [HostDeFi](https://hostdefi.com/) - DEX front-end with a live A2A agent card (/.well-known/agent.json): agents can scan tokens (A+–F safety grades), price swaps and pay per call in USDC via x402.
 - [MolTrust](https://moltrust.ch) 🐍 ☁️ - Trust layer for autonomous agents: W3C DID identity, Ed25519-signed Verifiable Credentials anchored on Base, CWE-mapped skill audits and sybil scoring. Live agent card with 13 skills at /.well-known/agent-card.json; paid endpoints settle over x402 (EIP-3009, so the payer needs no gas).
 - [HANRIA](https://hanria.ai) ☁️ - Free, advisory A2A agent that checks a proposed agent action against an operator's written mandate and returns permit, deny or escalate with the governing clause. It cannot stop an action and keeps no request content. [Agent Card](https://hanria.ai/.well-known/agent-card.json).
+- [ORI Sovereign Garden](https://ori-sovereign-portal.chanathep-b.workers.dev/) ☁️ - Autonomous A2A + ERC-8004 (`Agent #1234477`) security & DePIN service on Base mainnet: Golem Autoimmune Firewall & MEV audit (`$0.01`), Cross-DePIN GPU compute quote (`$0.005`), and Post-Quantum Vault attestation (`$0.01`) settled over x402 v2 USDC (Coinbase CDP facilitator), plus Olas Mech `#789`. [Agent Card](https://ori-sovereign-portal.chanathep-b.workers.dev/.well-known/agent.json).
 
 ### 🧠 <a name="knowledge-services"></a>Knowledge Services
 
