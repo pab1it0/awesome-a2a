@@ -167,6 +167,8 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [Health Vietnam Medical Knowledge Agent](https://healthvietnam.com/en/ai-agent) ☁️ - Read-only, zero-auth A2A v1.0 agent over an evidence-based multilingual medical library (8 languages: vi, en, zh, th, id, km, lo, my): send plain-text health queries to `https://healthvietnam.com/a2a` (`SendMessage`, `A2A-Version: 1.0`) and receive grounded articles with canonical HTML citations. Also provides a remote MCP server at `https://healthvietnam.com/mcp` and OpenAPI 3.1 clinical calculator APIs. [Agent Card](https://healthvietnam.com/.well-known/agent-card.json)
+
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
