@@ -119,6 +119,8 @@ A2A servers for generating and manipulating images.
 
 *See [google/crewai](#official-samples) for an example image generation tool.*
 
+- [Luroa A2A Media Studio](https://luroa.ai/) 📇 ☁️ - Stateless A2A v0.3.0 media planning and dual-engine spec agent for an [unlimited AI video & image generator](https://luroa.ai/) workflow (GPT Image 2.6 1K/2K/4K stills at 150/300 DPI + MiniMax H3 4-15s native-audio video across 8 aspect ratios). Live JSON-RPC at https://luroa-a2a-studio.bd-pages.workers.dev/a2a and MCP at https://luroa-mcp-studio.bd-pages.workers.dev/mcp. [Agent Card](https://luroa-a2a-studio.bd-pages.workers.dev/.well-known/agent-card.json) ([GitHub](https://github.com/ck1387/luroa-mcp))
+
 ### 💱 <a name="financial-services"></a>Financial Services
 
 A2A servers for financial operations, currency conversion, and financial data.
