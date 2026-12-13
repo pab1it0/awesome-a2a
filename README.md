@@ -213,6 +213,8 @@ A2A servers for software development, coding, version control, and DevOps.
 - [MolTrust](https://moltrust.ch) 🐍 ☁️ - Trust layer for autonomous agents: W3C DID identity, Ed25519-signed Verifiable Credentials anchored on Base, CWE-mapped skill audits and sybil scoring. Live agent card with 13 skills at /.well-known/agent-card.json; paid endpoints settle over x402 (EIP-3009, so the payer needs no gas).
 - [HANRIA](https://hanria.ai) ☁️ - Free, advisory A2A agent that checks a proposed agent action against an operator's written mandate and returns permit, deny or escalate with the governing clause. It cannot stop an action and keeps no request content. [Agent Card](https://hanria.ai/.well-known/agent-card.json).
 
+- [staccDOTsol/holosol-iaas](https://github.com/staccDOTsol/holosol-iaas) 🦀 ☁️ - Zero-signup 14-chain Solana and EVM JSON-RPC, WebSocket, Yellowstone gRPC, and 10G snapshot gateway with dynamic break-even pay-per-call pricing over x402 v2 and Streamable HTTP MCP (`https://holosol.xyz/mcp`). [Agent Card](https://holosol.xyz/.well-known/agent-card.json)
+
 ### 🧠 <a name="knowledge-services"></a>Knowledge Services
 
 A2A servers for knowledge management, document handling, and information extraction.
