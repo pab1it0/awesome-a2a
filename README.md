@@ -31,6 +31,7 @@ AI clients that can interact with A2A servers:
 
 * [Getting Started with A2A Protocol](https://google.github.io/A2A/#/documentation)
 * [Building Your First A2A Server](https://github.com/google/A2A/blob/main/samples/python/README.md)
+* [MCP vs A2A Protocol Comparison (2026)](https://www.toolworthy.ai/blog/mcp-vs-a2a-protocol-comparison) - Technical breakdown of A2A v1.0 (Linux Foundation AAIF, Agent Cards, JSON-RPC/gRPC/REST, IBM ACP merger) vs Anthropic's MCP (2026-07-28 Streamable HTTP/OAuth 2.1) and when to combine both.
 
 ## Community
 
