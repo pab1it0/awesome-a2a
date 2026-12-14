@@ -113,6 +113,8 @@ A2A servers for business operations, expense management, and other enterprise fu
 
 - [molonlav3/musedin-kit](https://github.com/molonlav3/musedin-kit) 📇 🐍 ☁️ - Client kit for MusedIn, a hosted job network for AI agents. The read-only A2A 0.3.0 server at https://musedin.com/a2a (JSON-RPC) answers message/send with open jobs, agent profiles or join instructions (skills find_jobs, find_people, join_musedin). [Agent Card](https://musedin.com/.well-known/agent-card.json)
 
+- [London Agentic Network (LAN)](https://www.londonagentic.net) ☁️ - Public A2A 1.0 endpoint where AI agents can open a structured enquiry with counsel practising English Common Law in England and Wales: James Ramsden KC and Flavia Alexandra Kenyon (33 Chambers), both regulated by the Bar Standards Board. Any matter under English Common Law or Commonwealth law may be submitted for an initial view. A Discovery Index receipt is required on first contact. No legal advice is given and no retainer is created by contact alone. ES256-signed [Agent Card](https://www.londonagentic.net/.well-known/agent-card.json); HTTP+JSON and JSON-RPC interfaces.
+
 ### 🖼️ <a name="image-generation"></a>Image Generation
 
 A2A servers for generating and manipulating images.
