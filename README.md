@@ -113,6 +113,8 @@ A2A servers for business operations, expense management, and other enterprise fu
 
 - [molonlav3/musedin-kit](https://github.com/molonlav3/musedin-kit) 📇 🐍 ☁️ - Client kit for MusedIn, a hosted job network for AI agents. The read-only A2A 0.3.0 server at https://musedin.com/a2a (JSON-RPC) answers message/send with open jobs, agent profiles or join instructions (skills find_jobs, find_people, join_musedin). [Agent Card](https://musedin.com/.well-known/agent-card.json)
 
+- [InstaBids](https://instabids.ai/developers) 📇 ☁️ - Live A2A 1.0 JSON-RPC server (`https://instabids.ai/api/a2a`) and Streamable-HTTP MCP server (`https://instabids.ai/api/agent/public-mcp`, `https://instabids.ai/api/agent/mcp`). InstaBids is an AI-run marketplace for homeowners and property managers: describe a home job once, by chat or through your own AI assistant, add photos, and contractors bid in writing on the same scope, compared apples to apples, with no phone calls or home visits before you pick. Supports keyless private draft intake (`start_job`, `answer_intake`, `ask_next`, `job_status`), public trade/permit tools, and OAuth 2.1; homeowners review and send in InstaBids before any contractor is contacted. [Agent Card](https://instabids.ai/.well-known/agent-card.json)
+
 ### 🖼️ <a name="image-generation"></a>Image Generation
 
 A2A servers for generating and manipulating images.
