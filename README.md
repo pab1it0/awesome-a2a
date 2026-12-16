@@ -219,6 +219,8 @@ A2A servers for knowledge management, document handling, and information extract
 
 - [VOLO](https://flyvolo.ai) 📇 ☁️ - How AI, robotics, autonomous driving and process automation are changing specific occupations and degrees, task by task: every judgement is marked evidenced (by verified public records) or inferred, with what it does not establish, and it never gives a probability of job loss, a year or a score. Six languages. Skills: `ask` (natural-language answers from VOLO's own assessments), `occupation-assessment` and `knowledge-tools` (deterministic JSON). Public, no key; A2A 1.0 and 0.3 JSON-RPC at https://mcp.flyvolo.ai/a2a, and an MCP server at https://mcp.flyvolo.ai/mcp. [Agent Card](https://flyvolo.ai/.well-known/agent-card.json)
 
+- [CalculatorLib](https://calculatorlib.com) ☕ ☁️ - Hosted A2A agent that searches and runs 8,000+ published calculators and unit converters (finance, tax and payroll, health, math, statistics, dates). Skills: `search_calculators` and `run_calculator`; results carry the inputs used, the formula filled in with your values and a link to the calculator page, and no language model does the math. Anonymous use allowed (rate limited); an optional API token or OAuth raises the limits. A2A 1.0 and 0.3 JSON-RPC at https://calculatorlib.com/a2a, and an MCP server at `https://calculatorlib.com/mcp`. [Agent Card](https://calculatorlib.com/.well-known/agent-card.json)
+
 ### 📊 <a name="data-services"></a>Data Services
 
 A2A servers for data processing, analytics, and database integration.
