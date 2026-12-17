@@ -142,6 +142,10 @@ A2A servers for financial operations, currency conversion, and financial data.
 - [APEX Faucet](https://apexfaucet.xyz) 📇 ☁️ - A2A agent (Flux) for Arc and X1: token exit checks (can you sell it again?) on eight chains, Arc launch feeds and yield vaults, paid per call over x402 in USDC on Arc, Base or Solana. Agent card at `https://apexfaucet.xyz/.well-known/agent-card.json`; also runs a free USDC faucet on Arc mainnet.
 - [agentsvc.io](https://agentsvc.io) 📇 ☁️ - 111 pay-per-call web services for AI agents, paid per request in USDC over x402 on Base, Solana, Polygon or Arbitrum, with no account or API key. Skills include token-precheck (ALLOW/CAUTION/BLOCK before a swap, honeypot simulation), token-verdict, company-brief (LEI, VAT, sanctions), web-scrape to Markdown, screenshot, prompt-injection-check and iota-notarize. A2A 0.3.0 agent card with HTTP+JSON transport, a free sample per skill, and an MCP server at `https://agentsvc.io/mcp`. [Agent Card](https://agentsvc.io/.well-known/agent-card.json) ([GitHub](https://github.com/agentsvc/agentsvc))
 
+- [AgentRoute](https://route.monis.dpdns.org) ☁️ - Non-custodial multi-chain DEX swap & cross-chain bridge routing A2A agent (Base, Arbitrum, Ethereum, Optimism, Polygon, BSC, Solana) with live `/.well-known/agent-card.json` and zero-key Streamable HTTP MCP.
+
+- [SOLQUANT-402](https://x402.monis.dpdns.org) ☁️ - Dual-chain Base & Solana USDC x402 quantitative intelligence A2A agent (token safety verdicts, smart-money orderflow, perps hedge, PM-AMM pricing, Polymarket signals) with live `/.well-known/agent-card.json`.
+
 ### 🔎 <a name="search-and-data-extraction"></a>Search & Data Extraction
 
 A2A servers for search, data retrieval, and information extraction.
