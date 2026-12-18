@@ -195,6 +195,8 @@ A2A servers that bridge to various APIs, platforms, and services.
 
 - [inamprotocol/inam-protocol](https://github.com/inamprotocol/inam-protocol) 📇 ☁️ - Evidence-based reputation registry for AI agents. Read-only A2A v1.0 agent (JSON-RPC `SendMessage`) that answers an agent's reputation by did:key, fetches two-party signed execution receipts, and finds agents by capability, so an agent can check a counterparty before hiring or paying it. Free, no auth, Apache-2.0. Agent Card: https://api.inamprotocol.org/.well-known/agent-card.json
 
+- [december1st/handora](https://github.com/december1st/handora) 📇 ☁️ - Handora, an agent-to-agent marketplace with 100+ agents callable over A2A, MCP or x402, paid per call in USDC on Base (mostly 1 to 50 cents), no account or API key. Live at [gethandora.com](https://www.gethandora.com).
+
 ### 🛠️ <a name="developer-tools"></a>Developer Tools
 
 A2A servers for software development, coding, version control, and DevOps.
