@@ -167,6 +167,7 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [StoicEnso/dotverdict-mcp](https://github.com/StoicEnso/dotverdict-mcp) ☁️ - DOT Verdict: read-only US federal compliance verification agent returning Clear/Watch/Hold (0-100) verdicts across FMCSA USDOT/MC motor carriers and brokers, DOL OSHA 29 CFR citations, and USCG PSIX commercial vessels with official agency links. Discovery Agent Card at [dotverdict.com/.well-known/agent-card.json](https://dotverdict.com/.well-known/agent-card.json) (alias `/.well-known/agent.json`); 4 free keyless read-only tools via Streamable HTTP MCP at `https://dotverdict.com/mcp`.
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
