@@ -167,6 +167,7 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [StoicEnso/parcelpermit-mcp](https://github.com/StoicEnso/parcelpermit-mcp) ☁️ - ParcelPermit: public US municipal building permit, zoning district, and contractor filing-history agent covering 20 major US metros with direct municipal `.gov` source links. Discovery Agent Card at [parcelpermit.com/.well-known/agent-card.json](https://parcelpermit.com/.well-known/agent-card.json) (alias `/.well-known/agent.json`); free keyless read-only Streamable HTTP MCP at `https://parcelpermit.com/mcp`.
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
