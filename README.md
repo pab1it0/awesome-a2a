@@ -167,6 +167,7 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [StoicEnso/auroraoval-mcp](https://github.com/StoicEnso/auroraoval-mcp) ☁️ - AuroraOval: live cloud-adjusted Northern and Southern Lights forecast agent combining 1-minute NOAA SOLAR1/DSCOVR solar wind (Bz, Bt, speed, ETA), OVATION oval reach, darkness windows, and hourly cloud cover across 529 hubs or any GPS point. Discovery Agent Card at [auroraoval.com/.well-known/agent-card.json](https://auroraoval.com/.well-known/agent-card.json) (alias `/.well-known/agent.json`); free keyless read-only Streamable HTTP MCP at `https://auroraoval.com/mcp`.
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
