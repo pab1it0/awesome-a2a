@@ -167,6 +167,7 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [StoicEnso/barowatch-mcp](https://github.com/StoicEnso/barowatch-mcp) ☁️ - BaroWatch: standalone web, API, and barometric pressure-drop velocity radar (not an Apple Watch app) delivering 96-hour MSL pressure forecasts, migraine pressure-trigger risk windows, elevation calibration, and air quality across 1,660+ global cities. Discovery Agent Card at [barowatch.com/.well-known/agent-card.json](https://barowatch.com/.well-known/agent-card.json) (alias `/.well-known/agent.json`); free keyless read-only Streamable HTTP MCP at `https://barowatch.com/mcp`.
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
