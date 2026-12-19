@@ -219,6 +219,8 @@ A2A servers for knowledge management, document handling, and information extract
 
 - [VOLO](https://flyvolo.ai) 📇 ☁️ - How AI, robotics, autonomous driving and process automation are changing specific occupations and degrees, task by task: every judgement is marked evidenced (by verified public records) or inferred, with what it does not establish, and it never gives a probability of job loss, a year or a score. Six languages. Skills: `ask` (natural-language answers from VOLO's own assessments), `occupation-assessment` and `knowledge-tools` (deterministic JSON). Public, no key; A2A 1.0 and 0.3 JSON-RPC at https://mcp.flyvolo.ai/a2a, and an MCP server at https://mcp.flyvolo.ai/mcp. [Agent Card](https://flyvolo.ai/.well-known/agent-card.json)
 
+- [xuejinwei97/tianji-ziwei-skill](https://github.com/xuejinwei97/tianji-ziwei-skill) 📇 ☁️ - Zero-auth, zero-LLM deterministic lunisolar Zi Wei Dou Shu three-layer chart overlay, 64-hexagram Yangzhai Feng Shui, and 2027 Ding-Wei annual focus server on Cloudflare Pages. Exposes A2A 1.0 JSON-RPC + Streamable HTTP MCP at https://tianji-ziwei-a26.pages.dev/mcp and HTTP+JSON search at https://tianji-ziwei-a26.pages.dev/.well-known/search. Verified Level 5/5 (`Agent-Native`) on Cloudflare `isitagentready.com`. [Agent Card](https://tianji-ziwei-a26.pages.dev/.well-known/agent-card.json)
+
 ### 📊 <a name="data-services"></a>Data Services
 
 A2A servers for data processing, analytics, and database integration.
