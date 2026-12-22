@@ -212,6 +212,7 @@ A2A servers for software development, coding, version control, and DevOps.
 - [HostDeFi](https://hostdefi.com/) - DEX front-end with a live A2A agent card (/.well-known/agent.json): agents can scan tokens (A+–F safety grades), price swaps and pay per call in USDC via x402.
 - [MolTrust](https://moltrust.ch) 🐍 ☁️ - Trust layer for autonomous agents: W3C DID identity, Ed25519-signed Verifiable Credentials anchored on Base, CWE-mapped skill audits and sybil scoring. Live agent card with 13 skills at /.well-known/agent-card.json; paid endpoints settle over x402 (EIP-3009, so the payer needs no gas).
 - [HANRIA](https://hanria.ai) ☁️ - Free, advisory A2A agent that checks a proposed agent action against an operator's written mandate and returns permit, deny or escalate with the governing clause. It cannot stop an action and keeps no request content. [Agent Card](https://hanria.ai/.well-known/agent-card.json).
+- [Clayton Cybersecurity](https://claytoncyber.com) 📇 ☁️ - Read-only, zero-auth A2A v1.0 JSON-RPC security, OSINT, and compliance agent (`https://claytoncyber.com/a2a/v1`) with a SealKeeper EdDSA SEAL, paired with a 60-tool remote Streamable HTTP MCP server (`https://claytoncyber.com/mcp`) and 9 live Base USDC x402 v2 endpoints (`/.well-known/x402.json`). [Agent Card](https://claytoncyber.com/.well-known/agent-card.json) ([GitHub](https://github.com/claytoncybersecurity/claytoncyber-mcp))
 
 ### 🧠 <a name="knowledge-services"></a>Knowledge Services
 
