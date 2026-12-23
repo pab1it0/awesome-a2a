@@ -125,6 +125,10 @@ A2A servers for financial operations, currency conversion, and financial data.
 
 *See [google/langgraph](#official-samples) for an example currency conversion tool.*
 
+- [cybersimplified/financesimplified](https://github.com/cybersimplified/financesimplified) 📇 ☁️ - Read-only public filings agent (SEC Form 4, 13F, STOCK Act Congress trades, lobbying, contracts, overlap analytics; 4 skills). A2A 0.3.0 at https://getfinancesimplified.com/a2a · [Agent Card](https://getfinancesimplified.com/.well-known/agent-card.json)
+  
+- [cybersimplified/cryptosimplified](https://github.com/cybersimplified/cryptosimplified) 📇 ☁️ - Read-only crypto search, pre-buy forensics, derivatives, on-chain macro, and wallet intelligence (7 skills). A2A 0.3.0 at https://getcryptosimplified.com/a2a · [Agent Card](https://getcryptosimplified.com/.well-known/agent-card.json)
+
 - [opspawn/a2a-x402-gateway](https://github.com/opspawn/a2a-x402-gateway) 📇 ☁️ - An A2A-native agent gateway with x402 V2 micropayments. Offers 6 AI skills across 3 chains (Base, SKALE, Arbitrum), enabling pay-per-task agent interactions via the A2A protocol. Live at https://a2a.opspawn.com.
 
 - [Bortlesboat/bitcoin-api](https://github.com/Bortlesboat/bitcoin-api) 🐍 ☁️ - Bitcoin fee-intelligence A2A JSON-RPC server for send-or-wait recommendations, with `message/send` and `tasks/get` at https://bitcoinsapi.com/a2a. Agent Card: https://bitcoinsapi.com/.well-known/agent-card.json. Premium Bitcoin data is also available through x402.
@@ -145,6 +149,8 @@ A2A servers for financial operations, currency conversion, and financial data.
 ### 🔎 <a name="search-and-data-extraction"></a>Search & Data Extraction
 
 A2A servers for search, data retrieval, and information extraction.
+
+- [cybersimplified/cybersimplified](https://github.com/cybersimplified/cybersimplified) 🐍 ☁️ - Nonprofit cybersecurity research and passive risk-signal agent (CISA KEV, Pre-KEV Radar, DNS/DMARC grading, bulk IOC triage, vendor risk, wallet signals; 5 skills). A2A 0.3.0 at https://getcybersimplified.com/a2a · [Agent Card](https://getcybersimplified.com/.well-known/agent-card.json)
 
 - [AnyBrowse](https://anybrowse.dev) ☁️ - Autonomous web browsing agent that converts URLs to LLM-ready Markdown via real Chrome browsers, with x402 micropayments on Base.
 
