@@ -166,6 +166,8 @@ A2A servers for search, data retrieval, and information extraction.
 
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
+- [CodeTrendy Listing Search Agent](https://codetrendy.com) 📇 ☁️ - Read-only A2A agent for CodeTrendy, a directory of startups, dev tools and online products. Send a plain-text query with `SendMessage` and get a completed task whose artifact lists matching approved listings (title, slug, URL path, tagline, categories). One skill, A2A 1.0 JSON-RPC at `https://codetrendy.com/api/a2a`, public data, no account or API key. [Agent Card](https://codetrendy.com/.well-known/agent-card.json)
+
 
 ### 💬 <a name="communication-services"></a>Communication Services
 
