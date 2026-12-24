@@ -167,6 +167,8 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [EuroStoreIndex](https://eurostoreindex.com/developers#a2a) ☁️ - Read-only European e-commerce intelligence agent covering 448,408 verified online stores across 30 European markets (platforms, local payment rails, parcel carriers, ad pixels, and storefront grading) with zero auth. Live A2A v1.0 & v0.3 JSON-RPC endpoint (`POST https://eurostoreindex.com/a2a` supporting `SendMessage`, `message/send`, `GetTask`, `tasks/get`), [Agent Card](https://eurostoreindex.com/.well-known/agent-card.json), and remote MCP at `https://eurostoreindex.com/mcp`.
+
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
