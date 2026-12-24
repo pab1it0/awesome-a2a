@@ -167,6 +167,9 @@ A2A servers for search, data retrieval, and information extraction.
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
 
+- [satsforge-labs/satsforge-l402-api](https://github.com/satsforge-labs/satsforge-l402-api) 🐍 ☁️ - A2A JSON-RPC 2.0 agent for pay-per-call web search, clean Markdown, page metadata, DNS/TLS audits and JS rendering, with Bitcoin Lightning L402 payments and a 5,000-sat prepaid option. Agent Card: https://satsforge.tail55ceab.ts.net/.well-known/agent-card.json
+
+
 ### 💬 <a name="communication-services"></a>Communication Services
 
 A2A servers for messaging, email, and other communication tools.
