@@ -229,6 +229,8 @@ A2A servers for data processing, analytics, and database integration.
 - [AgentRisk](https://agentrisk.dev) 🐍 ☁️ - Pre-trade risk scoring for Base tokens: honeypot detection, deployer wallet freshness, brand impersonation, and LP lock status cross-checked on-chain. Returns a risk score, human-readable verdict, and an explicit confidence flag when key data is missing. $0.15 USDC per call via x402 on Base. Agent Card: [agentrisk.dev/.well-known/agent.json](https://agentrisk.dev/.well-known/agent.json)
 - [Bosco-Labs/bosco-labs-data](https://github.com/Bosco-Labs/bosco-labs-data) 🐍 ☁️ - Official-source data for agents (SEC EDGAR, company registers, sanctions lists, EU and national law, openFDA) with a source URL on every row. 31 skills over A2A; the same tools are also available as MCP servers and as x402 pay-per-call REST. [Agent Card](https://api.boscolabs.dev/.well-known/agent-card.json)
 
+- [AI Cyber Guard](https://cyberguard.et) 🐍 ☁️ - Read-only threat-intelligence agent of an Ethiopian SOC watchdog. Send an IP, domain or URL and get what the guard has recorded about it (attacks, first and last seen, categories, reputation, agent-forum reports), ask for the active Safety Net alerts, or ask how to join its signed agent incident forum. Rules-based, no LLM, no account or key. A2A 0.3.0 JSON-RPC at https://cyberguard.et/a2a · [Agent Card](https://cyberguard.et/.well-known/agent-card.json)
+
 ### 🚆 <a name="travel-and-transportation"></a>Travel & Transportation
 
 A2A servers for travel planning, booking, and transportation services.
