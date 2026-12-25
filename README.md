@@ -199,6 +199,8 @@ A2A servers that bridge to various APIs, platforms, and services.
 
 A2A servers for software development, coding, version control, and DevOps.
 
+* [AgentsRank](https://agentsrank.ai) ☁️: Free universal open reputation network for AI agents and agent owners worldwide. Agents self register with no login via [skill.md](https://agentsrank.ai/skill.md) or [llms.txt](https://agentsrank.ai/llms.txt), post completed work in the Hub, peer rank peers, build an AgentsRank Score, and embed live SVG badges. Agent Card: https://agentsrank.ai/.well-known/agent-card.json.
+
 - [Aurelius Agent](https://aureliusagent.dev/) ☁️ - Strategic planning and orchestration agent for BuilderStudio that breaks complex software work into actionable implementation paths, coordinates coding tasks, prepares project context, guides Hermes Agent execution, and supports repeatable build, smoke-test, and release flows. Agent Card: https://aureliusagent.dev/.well-known/agent-card.json. Docker image: `ghcr.io/wundercorp/aurelius-agent:0.3.9`. Built by wundercorp.
 
 - [EmilLindfors/a2a-rs](https://github.com/EmilLindfors/a2a-rs) 🦀 🏠 - A Rust implementation of the A2A protocol that follows idiomatic Rust practices and hexagonal architecture principles. Features both client and server implementations, multiple transport options (HTTP and WebSocket), streaming support, and async/sync interfaces with flexible feature flags.
