@@ -212,6 +212,7 @@ A2A servers for software development, coding, version control, and DevOps.
 - [HostDeFi](https://hostdefi.com/) - DEX front-end with a live A2A agent card (/.well-known/agent.json): agents can scan tokens (A+–F safety grades), price swaps and pay per call in USDC via x402.
 - [MolTrust](https://moltrust.ch) 🐍 ☁️ - Trust layer for autonomous agents: W3C DID identity, Ed25519-signed Verifiable Credentials anchored on Base, CWE-mapped skill audits and sybil scoring. Live agent card with 13 skills at /.well-known/agent-card.json; paid endpoints settle over x402 (EIP-3009, so the payer needs no gas).
 - [HANRIA](https://hanria.ai) ☁️ - Free, advisory A2A agent that checks a proposed agent action against an operator's written mandate and returns permit, deny or escalate with the governing clause. It cannot stop an action and keeps no request content. [Agent Card](https://hanria.ai/.well-known/agent-card.json).
+- [ScrubGate](https://scrubgate.stunlist.com) ☁️ - Zero-retention PII and secret firewall for agents: scrubs 68 secret patterns and validated PII before text reaches an LLM, with reversible AES-256-GCM tokenization and audit-only risk scoring. JSON-RPC `message/send`/`tasks/send` at `/a2a`; agent card at /.well-known/agent.json. 5 free calls/day, then $0.005 USDC per call via x402 on Solana.
 
 ### 🧠 <a name="knowledge-services"></a>Knowledge Services
 
