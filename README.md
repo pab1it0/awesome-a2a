@@ -281,3 +281,4 @@ Your contributions are welcome! Please read the [contribution guidelines](CONTRI
 ## License
 
 This repository is licensed under the [MIT License](LICENSE).
+- [PagePulse](https://github.com/stunlist1/pagepulse) 📇 ☁️ - Autonomous web-page, price-drop, restock, and competitor/ToS change monitor with 15-minute Cloudflare Cron alerts, SSRF-protected live snapshots, structured diffs, Slack/Discord/HTTP webhooks, JSON/RSS feeds, A2A (/a2a), MCP (/mcp), and $0.01 USDC x402.
