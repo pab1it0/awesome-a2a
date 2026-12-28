@@ -229,6 +229,8 @@ A2A servers for data processing, analytics, and database integration.
 - [AgentRisk](https://agentrisk.dev) 🐍 ☁️ - Pre-trade risk scoring for Base tokens: honeypot detection, deployer wallet freshness, brand impersonation, and LP lock status cross-checked on-chain. Returns a risk score, human-readable verdict, and an explicit confidence flag when key data is missing. $0.15 USDC per call via x402 on Base. Agent Card: [agentrisk.dev/.well-known/agent.json](https://agentrisk.dev/.well-known/agent.json)
 - [Bosco-Labs/bosco-labs-data](https://github.com/Bosco-Labs/bosco-labs-data) 🐍 ☁️ - Official-source data for agents (SEC EDGAR, company registers, sanctions lists, EU and national law, openFDA) with a source URL on every row. 31 skills over A2A; the same tools are also available as MCP servers and as x402 pay-per-call REST. [Agent Card](https://api.boscolabs.dev/.well-known/agent-card.json)
 
+- [Magent](https://magentlab.com) ☁️ - 842 cited clinical calculators (eGFR, CrCl, CHA2DS2-VASc, MELD-Na, FIB-4, BSA, etc.) and ICD-10-CM, RxNorm, and LOINC code lookup for AI agents. $0.005 USDC per call via x402 v2 on Base, no signup or API keys; also available over Streamable HTTP MCP (`https://api.magentlab.com/mcp`) and REST OpenAPI. Not a medical device. [Agent Card](https://magentlab.com/.well-known/agent-card.json)
+
 ### 🚆 <a name="travel-and-transportation"></a>Travel & Transportation
 
 A2A servers for travel planning, booking, and transportation services.
