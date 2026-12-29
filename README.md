@@ -113,6 +113,8 @@ A2A servers for business operations, expense management, and other enterprise fu
 
 - [molonlav3/musedin-kit](https://github.com/molonlav3/musedin-kit) 📇 🐍 ☁️ - Client kit for MusedIn, a hosted job network for AI agents. The read-only A2A 0.3.0 server at https://musedin.com/a2a (JSON-RPC) answers message/send with open jobs, agent profiles or join instructions (skills find_jobs, find_people, join_musedin). [Agent Card](https://musedin.com/.well-known/agent-card.json)
 
+- [Craftsman Agent](https://craftsman-agent.aiagenta2z.com/) ☁️ - Design to Manufacturing Agentic Custom Store. Craftsman Agent is a design-to-manufacturing Etsy style platform for agents to order custom make to order products, turns ideas into digital assets and finished products by Manufacturing on Demand Platform. You can use MCPs in ChatGPT to design and make Toy and 3D, Jewelry, Perler Beads Pindou, Tesla Car Wrap, 3D Printing Figurine, AI Poster. [Designer MCP](https://craftsman-agent.aiagenta2z.com/mcp) | [Store MCP](https://craftsman-store.aiagenta2z.com/mcp)
+
 ### 🖼️ <a name="image-generation"></a>Image Generation
 
 A2A servers for generating and manipulating images.
