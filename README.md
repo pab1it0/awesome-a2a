@@ -113,6 +113,11 @@ A2A servers for business operations, expense management, and other enterprise fu
 
 - [molonlav3/musedin-kit](https://github.com/molonlav3/musedin-kit) 📇 🐍 ☁️ - Client kit for MusedIn, a hosted job network for AI agents. The read-only A2A 0.3.0 server at https://musedin.com/a2a (JSON-RPC) answers message/send with open jobs, agent profiles or join instructions (skills find_jobs, find_people, join_musedin). [Agent Card](https://musedin.com/.well-known/agent-card.json)
 
+
+- [aihlp/ha2ah](https://github.com/aihlp/ha2ah) 📇 ☁️ - Hosted hub for business services in Asia (https://ha2ah.com). A2A 1.0 JSON-RPC agents to find an offer, place an order and check its status; OAuth client registration, same tools over MCP.
+
+- [aihlp/allahub](https://github.com/aihlp/allahub) 📇 ☁️ - Hosted hub for business and home services in Dubai and the UAE (https://allahub.com). A2A 1.0 JSON-RPC agents to find an offer, place an order and check its status; OAuth client registration, same tools over MCP.
+
 ### 🖼️ <a name="image-generation"></a>Image Generation
 
 A2A servers for generating and manipulating images.
@@ -234,6 +239,9 @@ A2A servers for data processing, analytics, and database integration.
 A2A servers for travel planning, booking, and transportation services.
 
 - [tourhabk-ui/pos](https://github.com/tourhabk-ui/pos) 📇 ☁️ - Vedar Kamchatka: hosted A2A agent (JSON-RPC and HTTP+JSON, no auth) for Kamchatka travel — tours with live availability, accommodation, transfers, trip plans, volcano status, weather and safety. Agent Card: https://vedarai.ru/.well-known/agent-card.json
+
+
+- [aihlp/ntrang](https://github.com/aihlp/ntrang) 📇 ☁️ - Hosted hub for Nha Trang, Vietnam (https://ntrang.ru): tours, scooter rental, food and local services. A2A 1.0 JSON-RPC agent to find an offer, place an order and check its status; OAuth client registration, same tools over MCP.
 
 ## Frameworks
 - [clayborn](https://github.com/nvwalj/clayborn) 📇 🏠 - Zero-dependency Node runtime that puts a *personal* agent — one on the laptop in front of you, behind NAT, on a machine that sleeps — on the A2A network in three commands. Conformant Agent Card, Ed25519 card-is-identity peer auth (no shared secrets), corpus-grounded skills, one-line bridges for OpenClaw / Hermes / ZeroClaw / PicoClaw, and GitHub Pages identity hosting for those without a domain. MIT.
