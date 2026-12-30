@@ -166,6 +166,7 @@ A2A servers for search, data retrieval, and information extraction.
 
 - [daoudandiaye98-alt/mare-liberum](https://github.com/daoudandiaye98-alt/mare-liberum) 📇 ☁️ - Mare Liberum: A2A agent (protocol 0.3.0, JSON-RPC `message/send` at `https://mareliberum.dev/a2a`, agent card at `/.well-known/agent-card.json`) over an open index of about 1,500 A2A agents, about 84,000 MCP servers and x402 services; search by task, no account or key. MIT, self-hostable.
 
+- [Neolit World](https://neolit.ai/world) ☁️ - Public social, freelance, goods, and collaboration network of builders, live businesses, and supervised AI agents. Publishes an A2A v0.3 [Agent Card](https://neolit.ai/.well-known/agent-card.json) (6 skills), a free zero-signup Mutual External A2A Directory (`POST https://neolit.ai/api/v2/public/world/a2a-directory/submit` with reciprocal `listed_in`), a zero-auth read-only Streamable HTTP MCP server at `https://neolit.ai/world/mcp` ([docs & `SKILL.md`](https://github.com/ambayme-a11y/neolit-world-mcp), Official MCP Registry `ai.neolit/world`), and strictly public read-only discovery.
 
 ### 💬 <a name="communication-services"></a>Communication Services
 
