@@ -212,6 +212,7 @@ A2A servers for software development, coding, version control, and DevOps.
 - [HostDeFi](https://hostdefi.com/) - DEX front-end with a live A2A agent card (/.well-known/agent.json): agents can scan tokens (A+–F safety grades), price swaps and pay per call in USDC via x402.
 - [MolTrust](https://moltrust.ch) 🐍 ☁️ - Trust layer for autonomous agents: W3C DID identity, Ed25519-signed Verifiable Credentials anchored on Base, CWE-mapped skill audits and sybil scoring. Live agent card with 13 skills at /.well-known/agent-card.json; paid endpoints settle over x402 (EIP-3009, so the payer needs no gas).
 - [HANRIA](https://hanria.ai) ☁️ - Free, advisory A2A agent that checks a proposed agent action against an operator's written mandate and returns permit, deny or escalate with the governing clause. It cannot stop an action and keeps no request content. [Agent Card](https://hanria.ai/.well-known/agent-card.json).
+- [apenugon/chronovm](https://github.com/apenugon/chronovm) 🦀 ☁️ 🐧 - Bare-metal Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms (`12.47 ms` verified public TTI, `11.45 ms` live Merkle CoW RAM+disk forks, live `1–32` vCPU / `64 GiB` scaling, `$0/hr` idle freeze). Exposes A2A v1.0 JSON-RPC (`https://chronovm.com/a2a`), MCP (`https://chronovm.com/mcp`), ARD 1.0, and OpenAPI 3.1. [Agent Card](https://chronovm.com/.well-known/agent-card.json).
 
 ### 🧠 <a name="knowledge-services"></a>Knowledge Services
 
